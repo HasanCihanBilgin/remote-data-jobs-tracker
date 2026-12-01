@@ -1,0 +1,33 @@
+skill,category,pattern
+SQL,Language,(?i)\bsql\b
+Python,Language,(?i)\bpython\b
+R,Language,"\bR\b(?:[ ,/)]|$)"
+Excel,Spreadsheet,(?i)\bexcel\b
+Google Sheets,Spreadsheet,(?i)google sheets
+Power BI,BI Tool,(?i)power ?bi
+Tableau,BI Tool,(?i)\btableau\b
+Looker,BI Tool,(?i)\blooker\b
+Looker Studio,BI Tool,(?i)looker studio|data studio
+Metabase,BI Tool,(?i)\bmetabase\b
+dbt,Data Stack,(?i)\bdbt\b
+Airflow,Data Stack,(?i)\bairflow\b
+Spark,Data Stack,(?i)\b(py)?spark\b
+Kafka,Data Stack,(?i)\bkafka\b
+Snowflake,Warehouse,(?i)\bsnowflake\b
+BigQuery,Warehouse,(?i)\bbig ?query\b
+Redshift,Warehouse,(?i)\bredshift\b
+Databricks,Warehouse,(?i)\bdatabricks\b
+PostgreSQL,Database,(?i)\bpostgre(s|sql)\b
+AWS,Cloud,(?i)\baws\b|amazon web services
+GCP,Cloud,(?i)\bgcp\b|google cloud
+Azure,Cloud,(?i)\bazure\b
+Pandas,Library,(?i)\bpandas\b
+Git,Engineering,(?i)\bgit(hub|lab)?\b
+Statistics,Analytics,(?i)\bstatistic(s|al)\b
+A/B Testing,Analytics,(?i)a/b test|ab test|experimentation
+Machine Learning,Analytics,(?i)machine learning|\bml\b
+Google Analytics,Analytics,(?i)google analytics|\bga4\b
+Data Modeling,Analytics,(?i)data model(l)?ing|dimensional model
+ETL,Analytics,(?i)\betl\b|\belt\b
+English,Soft Skill,(?i)fluent(ly)? in english|english (proficiency|fluency)|excellent english
+Communication,Soft Skill,(?i)communication skills|storytelling|stakeholder
