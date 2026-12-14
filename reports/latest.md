@@ -1,16 +1,16 @@
 # Remote Data Job Market Report
 
-_Generated 2026-12-13 · 931 data roles tracked over 12 day(s). Sources: [Himalayas](https://himalayas.app), [Remote OK](https://remoteok.com)._
+_Generated 2026-12-14 · 937 data roles tracked over 13 day(s). Sources: [Himalayas](https://himalayas.app), [Remote OK](https://remoteok.com)._
 
 ## Market overview (open roles)
 
 | role_family | open_jobs | junior_jobs | turkey_yes | turkey_maybe | pct_turkey_accessible |
 |---|---|---|---|---|---|
-| Data Analyst | 209 | 25 | 0 | 0 | 0.0 |
-| Data Engineer | 173 | 2 | 5 | 0 | 2.9 |
+| Data Analyst | 209 | 26 | 0 | 0 | 0.0 |
+| Data Engineer | 172 | 2 | 5 | 0 | 2.9 |
 | BI / Reporting | 151 | 6 | 1 | 0 | 0.7 |
-| Analytics Engineer | 108 | 1 | 0 | 0 | 0.0 |
-| Product Analyst | 70 | 5 | 1 | 0 | 1.4 |
+| Analytics Engineer | 105 | 1 | 0 | 0 | 0.0 |
+| Product Analyst | 69 | 5 | 1 | 0 | 1.4 |
 | Data Scientist | 10 | 0 | 1 | 0 | 10.0 |
 
 ## Top 15 skills for Data Analyst roles
@@ -37,28 +37,28 @@ _Generated 2026-12-13 · 931 data roles tracked over 12 day(s). Sources: [Himala
 
 | role_family | Airflow | Excel | Power BI | Python | SQL | Snowflake | Statistics | Tableau | dbt |
 |---|---|---|---|---|---|---|---|---|---|
-| Analytics Engineer | 23.4 | 10.9 | 32.8 | 65.7 | 91.2 | 38.7 | 21.9 | 33.6 | 57.7 |
-| BI / Reporting | 3.0 | 37.0 | 67.5 | 26.0 | 72.5 | 12.0 | 23.5 | 42.0 | 5.0 |
+| Analytics Engineer | 23.2 | 10.9 | 32.6 | 65.9 | 91.3 | 38.4 | 21.7 | 34.1 | 57.2 |
+| BI / Reporting | 3.0 | 36.5 | 67.5 | 26.1 | 72.9 | 11.8 | 23.2 | 42.4 | 4.9 |
 | Data Analyst | 1.8 | 38.0 | 41.3 | 41.7 | 68.1 | 10.9 | 35.5 | 33.3 | 8.3 |
-| Data Engineer | 25.1 | 5.9 | 11.9 | 68.5 | 70.3 | 27.9 | 5.5 | 11.0 | 27.4 |
+| Data Engineer | 25.0 | 5.9 | 11.8 | 68.6 | 70.5 | 27.7 | 5.5 | 10.9 | 27.7 |
 | Data Scientist | 18.8 |  | 6.3 | 87.5 | 81.3 | 12.5 | 75.0 | 12.5 | 12.5 |
-| Product Analyst | 2.4 | 19.3 | 19.3 | 57.8 | 77.1 | 14.5 | 28.9 | 22.9 | 8.4 |
+| Product Analyst | 2.4 | 20.2 | 20.2 | 57.1 | 77.4 | 14.3 | 28.6 | 22.6 | 8.3 |
 
 ## Salary benchmarks (USD, annualized)
 
 | role_family | seniority | jobs_with_salary | p25_usd | median_usd | p75_usd |
 |---|---|---|---|---|---|
 | Analytics Engineer | Mid | 15 | 101,250 | 125,000 | 145,656 |
-| Analytics Engineer | Senior | 36 | 142,125 | 165,149 | 178,088 |
+| Analytics Engineer | Senior | 37 | 142,500 | 167,214 | 175,000 |
 | BI / Reporting | Mid | 29 | 65,645 | 83,509 | 95,000 |
-| BI / Reporting | Senior | 38 | 106,788 | 130,575 | 148,100 |
+| BI / Reporting | Senior | 39 | 107,025 | 132,500 | 149,150 |
 | Data Analyst | Junior | 13 | 59,000 | 82,500 | 85,000 |
 | Data Analyst | Mid | 39 | 83,807 | 98,150 | 123,188 |
 | Data Analyst | Senior | 40 | 110,000 | 131,635 | 151,998 |
 | Data Engineer | Mid | 16 | 113,750 | 143,750 | 161,600 |
-| Data Engineer | Senior | 56 | 146,750 | 165,000 | 187,825 |
+| Data Engineer | Senior | 57 | 147,500 | 165,000 | 187,100 |
 | Data Scientist | Senior | 3 | 143,250 | 146,500 | 178,250 |
-| Product Analyst | Mid | 3 | 90,541 | 102,124 | 108,312 |
+| Product Analyst | Mid | 4 | 96,332 | 106,062 | 111,125 |
 | Product Analyst | Senior | 14 | 106,250 | 130,757 | 149,127 |
 
 ## Open roles a Turkey-based candidate can apply to
